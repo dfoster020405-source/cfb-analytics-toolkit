@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cfb-analytics-toolkit"
+version = "0.1.0"
+description = "Transparent, dependency-free tools for college football data analysis"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+authors = [{name = "Dylan Foster"}]
+dependencies = []
+
+[project.scripts]
+cfb-analytics = "cfb_analytics.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["cfb_analytics*"]

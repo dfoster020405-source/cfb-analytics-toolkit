@@ -1,0 +1,7 @@
+player_id,name,team,position,height,weight_lbs,snaps,seasons_used,years_elapsed,yards_per_attempt,turnover_rate
+S001,Example QB A,Fictional Plains,QB,6-2,210,520,2,3,8.1,0.025
+S002,Example QB B,Fictional Ridge,QB,6-4,225,480,1,2,7.2,0.018
+S003,Example QB C,Fictional Lake,QB,6-1,205,350,3,4,9.0,0.031
+S004,Example LB A,Fictional Plains,ILB,6-2,230,480,2,2,,
+S005,Example LB B,Fictional Ridge,LB,6-3,238,420,1,1,,
+S006,Example WR A,Fictional Lake,WR,6-0,190,300,0,1,,
